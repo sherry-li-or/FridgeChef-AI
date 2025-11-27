@@ -1,0 +1,5 @@
+{
+  "name": "FridgeChef AI",
+  "description": "智能冰箱食譜生成器 - 輸入現有食材，立即獲取美味食譜靈感",
+  "requestFramePermissions": []
+}
